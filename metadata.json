@@ -1,0 +1,6 @@
+{
+  "name": "HydroLock",
+  "description": "Forecast-based smart irrigation controller and rain lock-out engineering case study with live weather telemetry, FAO-56 evapotranspiration modeling, and zone water-balance simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
